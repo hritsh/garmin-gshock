@@ -65,7 +65,7 @@ the colors look very bright on regular screens, but this is intentional. the gar
 
 ### manual installation
 
-1. download the `.prg` file from [releases](https://github.com/hritsh/garmin-gshock/releases) the `export/` folder
+1. download the `.prg` file from [releases](https://github.com/hritsh/garmin-gshock/releases) or the `export/` folder
 2. connect your garmin watch to your computer (use openMTP if you're on mac)
 3. copy the `.prg` file to the `GARMIN/Apps` folder on your watch
 4. disconnect and select the watch face in your garmin settings
